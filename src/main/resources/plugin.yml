@@ -1,0 +1,9 @@
+name: KunyukPlugin
+version: 1.0.0
+main: id.kunyuk.plugin.KunyukPlugin
+api-version: '1.21'
+depend: [ModelEngine]
+commands:
+  spawnkunyuk:
+    description: Memunculkan mob Kunyuk
+    permission: kunyuk.spawn
